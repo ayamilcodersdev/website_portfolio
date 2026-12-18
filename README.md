@@ -1,6 +1,6 @@
 # Ayamil Coders Website Portfolio
 
-**[▶ Open the live website portfolio](https://516hackers.github.io/website_portfolio/)**
+**[▶ Open the live website portfolio](https://ayamilcodersdev.github.io/website_portfolio/)**
 
 Browse all published websites in the dashboard, or open any individual preview below.
 
@@ -17,10 +17,10 @@ Browse all published websites in the dashboard, or open any individual preview b
 
 | Category | Live website preview | Category gallery | Source |
 | --- | --- | --- | --- |
-| Schools | [Ideal Islamic School](https://516hackers.github.io/school_websites/ideal_islamic_school/) | [Browse gallery](https://516hackers.github.io/school_websites/) | [GitHub](https://github.com/516hackers/school_websites) |
-| Sports & Fitness | [Rehmani Power Gym](https://516hackers.github.io/sports_websites/rehmani_power_gym/) | [Browse gallery](https://516hackers.github.io/sports_websites/) | [GitHub](https://github.com/516hackers/sports_websites) |
-| Pharmacy | [Al-Sharif Pharmacy](https://516hackers.github.io/pharmacy_websites/al_sharif_pharmacy/) | [Browse gallery](https://516hackers.github.io/pharmacy_websites/) | [GitHub](https://github.com/516hackers/pharmacy_websites) |
-| Real Estate | [Zargham Real Estate](https://516hackers.github.io/real_estate_websites/zargham_real_estate/) | [Browse gallery](https://516hackers.github.io/real_estate_websites/) | [GitHub](https://github.com/516hackers/real_estate_websites) |
+| Schools | [Ideal Islamic School](https://ayamilcodersdev.github.io/school_websites/ideal_islamic_school/) | [Browse gallery](https://ayamilcodersdev.github.io/school_websites/) | [GitHub](https://github.com/ayamilcodersdev/school_websites) |
+| Sports & Fitness | [Rehmani Power Gym](https://ayamilcodersdev.github.io/sports_websites/rehmani_power_gym/) | [Browse gallery](https://ayamilcodersdev.github.io/sports_websites/) | [GitHub](https://github.com/ayamilcodersdev/sports_websites) |
+| Pharmacy | [Al-Sharif Pharmacy](https://ayamilcodersdev.github.io/pharmacy_websites/al_sharif_pharmacy/) | [Browse gallery](https://ayamilcodersdev.github.io/pharmacy_websites/) | [GitHub](https://github.com/ayamilcodersdev/pharmacy_websites) |
+| Real Estate | [Zargham Real Estate](https://ayamilcodersdev.github.io/real_estate_websites/zargham_real_estate/) | [Browse gallery](https://ayamilcodersdev.github.io/real_estate_websites/) | [GitHub](https://github.com/ayamilcodersdev/real_estate_websites) |
 
 <!-- live-demos:end -->
 

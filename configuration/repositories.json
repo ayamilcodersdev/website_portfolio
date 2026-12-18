@@ -6,12 +6,12 @@
       "repository": "school_websites",
       "category": "Schools",
       "count": 1,
-      "gallery": "https://516hackers.github.io/school_websites/",
+      "gallery": "https://ayamilcodersdev.github.io/school_websites/",
       "projects": [
         {
           "name": "Ideal Islamic School",
           "folder": "ideal_islamic_school",
-          "preview": "https://516hackers.github.io/school_websites/ideal_islamic_school/"
+          "preview": "https://ayamilcodersdev.github.io/school_websites/ideal_islamic_school/"
         }
       ]
     },
@@ -19,12 +19,12 @@
       "repository": "sports_websites",
       "category": "Sports & Fitness",
       "count": 1,
-      "gallery": "https://516hackers.github.io/sports_websites/",
+      "gallery": "https://ayamilcodersdev.github.io/sports_websites/",
       "projects": [
         {
           "name": "Rehmani Power Gym",
           "folder": "rehmani_power_gym",
-          "preview": "https://516hackers.github.io/sports_websites/rehmani_power_gym/"
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/rehmani_power_gym/"
         }
       ]
     },
@@ -32,12 +32,12 @@
       "repository": "pharmacy_websites",
       "category": "Pharmacy",
       "count": 1,
-      "gallery": "https://516hackers.github.io/pharmacy_websites/",
+      "gallery": "https://ayamilcodersdev.github.io/pharmacy_websites/",
       "projects": [
         {
           "name": "Al-Sharif Pharmacy",
           "folder": "al_sharif_pharmacy",
-          "preview": "https://516hackers.github.io/pharmacy_websites/al_sharif_pharmacy/"
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/al_sharif_pharmacy/"
         }
       ]
     },
@@ -45,12 +45,12 @@
       "repository": "real_estate_websites",
       "category": "Real Estate",
       "count": 1,
-      "gallery": "https://516hackers.github.io/real_estate_websites/",
+      "gallery": "https://ayamilcodersdev.github.io/real_estate_websites/",
       "projects": [
         {
           "name": "Zargham Real Estate",
           "folder": "zargham_real_estate",
-          "preview": "https://516hackers.github.io/real_estate_websites/zargham_real_estate/"
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/zargham_real_estate/"
         }
       ]
     }

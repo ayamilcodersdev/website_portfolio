@@ -2,12 +2,12 @@ import { readFileSync,writeFileSync } from 'node:fs';
 const readme=new URL('../README.md',import.meta.url);
 const manifest=JSON.parse(readFileSync(new URL('../configuration/repositories.json',import.meta.url),'utf8'));
 const esc=s=>String(s).replace(/[\\|\[\]<>]/g,c=>'\\'+c).replace(/[\r\n]+/g,' ');
-const live=(val)=>{const u=new URL(val);if(u.protocol!=='https:'||u.hostname!=='516hackers.github.io'||/[\s()]/.test(val))throw Error('Unexpected Pages URL: '+val);return u.href;};
+const live=(val)=>{const u=new URL(val);if(u.protocol!=='https:'||u.hostname!=='ayamilcodersdev.github.io'||/[\s()]/.test(val))throw Error('Unexpected Pages URL: '+val);return u.href;};
 const lines=['| Category | Live website preview | Category gallery | Source |','| --- | --- | --- | --- |'];
 for(const c of manifest.categories){
   if(!/^[a-z0-9_-]+$/i.test(c.repository))throw Error('Invalid repository slug');
   for(const p of c.projects){
-    lines.push('| '+esc(c.category)+' | ['+esc(p.name)+']('+live(p.preview)+') | [Browse gallery]('+live(c.gallery)+') | [GitHub](https://github.com/516hackers/'+c.repository+') |');
+    lines.push('| '+esc(c.category)+' | ['+esc(p.name)+']('+live(p.preview)+') | [Browse gallery]('+live(c.gallery)+') | [GitHub](https://github.com/ayamilcodersdev/'+c.repository+') |');
   }
 }
 const start='<!-- live-demos:start -->', end='<!-- live-demos:end -->', old=readFileSync(readme,'utf8');
