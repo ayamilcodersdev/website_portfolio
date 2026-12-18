@@ -44,6 +44,7 @@ Browse all published websites in the dashboard, or open any individual preview b
 - Use at least **7 distinct pages per website** and **7 meaningful content sections on every page**. Navigation, headers, and footers do not count. Do not invent details to meet the count.
 - Use an authentic organization logo when its source and permission to republish are confirmed. Otherwise use an original neutral identifier, not a guessed or copied logo.
 - Keep each preview clearly identified as an independent design concept. Verify page links, section counts, mobile layout and the footer before publishing.
+- At the top of each category README, link its live gallery. List every project under **Live demo previews** with its own direct preview link.
 - For every new live project, add its title and verified preview URL to `configuration/repositories.json` and the dashboard. Run `node scripts/sync-readme.mjs` to refresh the preview table in this README. Use `node scripts/sync-readme.mjs --check` to catch a stale table before pushing.
 
 ## Planned categories
