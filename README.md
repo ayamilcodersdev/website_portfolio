@@ -1,20 +1,28 @@
 # Ayamil Coders Website Portfolio
 
+**[▶ Open the live website portfolio](https://516hackers.github.io/website_portfolio/)**
+
+Browse all published websites in the dashboard, or open any individual preview below.
+
 ![Static HTML](https://img.shields.io/badge/stack-HTML%2C%20CSS%2C%20JS-0552df?style=flat-square) ![Pilot](https://img.shields.io/badge/stage-Sadiqabad%20pilot-0f3cb0?style=flat-square)
 
-[Dashboard preview](https://516hackers.github.io/website_portfolio/) · [Category manifest](./configuration/repositories.json)
+[Jump to live website previews](#live-website-previews) · [Category manifest](./configuration/repositories.json)
 
 > [!NOTE]
 > The published design concepts are independent and not affiliated with the organizations featured.
 
-## Pilot categories
+## Live website previews
 
-| Category | Repository | Gallery | Demo |
+<!-- live-demos:start -->
+
+| Category | Live website preview | Category gallery | Source |
 | --- | --- | --- | --- |
-| Schools | [Source](https://github.com/516hackers/school_websites) | [Explore](https://516hackers.github.io/school_websites/) | [Ideal Islamic School](https://516hackers.github.io/school_websites/ideal_islamic_school/) |
-| Sports & Fitness | [Source](https://github.com/516hackers/sports_websites) | [Explore](https://516hackers.github.io/sports_websites/) | [Rehmani Power Gym](https://516hackers.github.io/sports_websites/rehmani_power_gym/) |
-| Pharmacy | [Source](https://github.com/516hackers/pharmacy_websites) | [Explore](https://516hackers.github.io/pharmacy_websites/) | [Al-Sharif Pharmacy](https://516hackers.github.io/pharmacy_websites/al_sharif_pharmacy/) |
-| Real Estate | [Source](https://github.com/516hackers/real_estate_websites) | [Explore](https://516hackers.github.io/real_estate_websites/) | [Zargham Real Estate](https://516hackers.github.io/real_estate_websites/zargham_real_estate/) |
+| Schools | [Ideal Islamic School](https://516hackers.github.io/school_websites/ideal_islamic_school/) | [Browse gallery](https://516hackers.github.io/school_websites/) | [GitHub](https://github.com/516hackers/school_websites) |
+| Sports & Fitness | [Rehmani Power Gym](https://516hackers.github.io/sports_websites/rehmani_power_gym/) | [Browse gallery](https://516hackers.github.io/sports_websites/) | [GitHub](https://github.com/516hackers/sports_websites) |
+| Pharmacy | [Al-Sharif Pharmacy](https://516hackers.github.io/pharmacy_websites/al_sharif_pharmacy/) | [Browse gallery](https://516hackers.github.io/pharmacy_websites/) | [GitHub](https://github.com/516hackers/pharmacy_websites) |
+| Real Estate | [Zargham Real Estate](https://516hackers.github.io/real_estate_websites/zargham_real_estate/) | [Browse gallery](https://516hackers.github.io/real_estate_websites/) | [GitHub](https://github.com/516hackers/real_estate_websites) |
+
+<!-- live-demos:end -->
 
 ## Browse the portfolio
 
@@ -30,6 +38,13 @@
 - `configuration/repositories.json`: category and project index.
 - `.nojekyll`: serves the static source directly.
 - GitHub Pages source: `main`, root directory.
+
+## Publishing checklist
+
+- Use at least **7 distinct pages per website** and **7 meaningful content sections on every page**. Navigation, headers, and footers do not count. Do not invent details to meet the count.
+- Use an authentic organization logo when its source and permission to republish are confirmed. Otherwise use an original neutral identifier, not a guessed or copied logo.
+- Keep each preview clearly identified as an independent design concept. Verify page links, section counts, mobile layout and the footer before publishing.
+- For every new live project, add its title and verified preview URL to `configuration/repositories.json` and the dashboard. Run `node scripts/sync-readme.mjs` to refresh the preview table in this README. Use `node scripts/sync-readme.mjs --check` to catch a stale table before pushing.
 
 ## Planned categories
 
