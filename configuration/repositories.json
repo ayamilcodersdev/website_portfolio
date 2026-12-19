@@ -5,52 +5,72 @@
     {
       "repository": "school_websites",
       "category": "Schools",
-      "count": 1,
+      "count": 2,
       "gallery": "https://ayamilcodersdev.github.io/school_websites/",
       "projects": [
         {
           "name": "Ideal Islamic School",
           "folder": "ideal_islamic_school",
           "preview": "https://ayamilcodersdev.github.io/school_websites/ideal_islamic_school/"
+        },
+        {
+          "name": "Bismillah Higher Secondary School",
+          "folder": "bismillah_higher_secondary_school",
+          "preview": "https://ayamilcodersdev.github.io/school_websites/bismillah_higher_secondary_school/"
         }
       ]
     },
     {
       "repository": "sports_websites",
       "category": "Sports & Fitness",
-      "count": 1,
+      "count": 2,
       "gallery": "https://ayamilcodersdev.github.io/sports_websites/",
       "projects": [
         {
           "name": "Rehmani Power Gym",
           "folder": "rehmani_power_gym",
           "preview": "https://ayamilcodersdev.github.io/sports_websites/rehmani_power_gym/"
+        },
+        {
+          "name": "Leo Fitness Club",
+          "folder": "leo_fitness_club",
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/leo_fitness_club/"
         }
       ]
     },
     {
       "repository": "pharmacy_websites",
       "category": "Pharmacy",
-      "count": 1,
+      "count": 2,
       "gallery": "https://ayamilcodersdev.github.io/pharmacy_websites/",
       "projects": [
         {
           "name": "Al-Sharif Pharmacy",
           "folder": "al_sharif_pharmacy",
           "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/al_sharif_pharmacy/"
+        },
+        {
+          "name": "New Inshal Medicine",
+          "folder": "new_inshal_medicine",
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/new_inshal_medicine/"
         }
       ]
     },
     {
       "repository": "real_estate_websites",
       "category": "Real Estate",
-      "count": 1,
+      "count": 2,
       "gallery": "https://ayamilcodersdev.github.io/real_estate_websites/",
       "projects": [
         {
           "name": "Zargham Real Estate",
           "folder": "zargham_real_estate",
           "preview": "https://ayamilcodersdev.github.io/real_estate_websites/zargham_real_estate/"
+        },
+        {
+          "name": "Shama Real Estate",
+          "folder": "shama_real_estate",
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/shama_real_estate/"
         }
       ]
     }
