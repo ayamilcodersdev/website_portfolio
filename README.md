@@ -19,12 +19,16 @@ Browse all published websites in the dashboard, or open any individual preview b
 | --- | --- | --- | --- |
 | Schools | [Ideal Islamic School](https://ayamilcodersdev.github.io/school_websites/ideal_islamic_school/) | [Browse gallery](https://ayamilcodersdev.github.io/school_websites/) | [GitHub](https://github.com/ayamilcodersdev/school_websites) |
 | Schools | [Bismillah Higher Secondary School](https://ayamilcodersdev.github.io/school_websites/bismillah_higher_secondary_school/) | [Browse gallery](https://ayamilcodersdev.github.io/school_websites/) | [GitHub](https://github.com/ayamilcodersdev/school_websites) |
+| Schools | [GPS Old Sadiqabad](https://ayamilcodersdev.github.io/school_websites/gps_old_sadiqabad/) | [Browse gallery](https://ayamilcodersdev.github.io/school_websites/) | [GitHub](https://github.com/ayamilcodersdev/school_websites) |
 | Sports & Fitness | [Rehmani Power Gym](https://ayamilcodersdev.github.io/sports_websites/rehmani_power_gym/) | [Browse gallery](https://ayamilcodersdev.github.io/sports_websites/) | [GitHub](https://github.com/ayamilcodersdev/sports_websites) |
 | Sports & Fitness | [Leo Fitness Club](https://ayamilcodersdev.github.io/sports_websites/leo_fitness_club/) | [Browse gallery](https://ayamilcodersdev.github.io/sports_websites/) | [GitHub](https://github.com/ayamilcodersdev/sports_websites) |
+| Sports & Fitness | [Body Studio](https://ayamilcodersdev.github.io/sports_websites/body_studio/) | [Browse gallery](https://ayamilcodersdev.github.io/sports_websites/) | [GitHub](https://github.com/ayamilcodersdev/sports_websites) |
 | Pharmacy | [Al-Sharif Pharmacy](https://ayamilcodersdev.github.io/pharmacy_websites/al_sharif_pharmacy/) | [Browse gallery](https://ayamilcodersdev.github.io/pharmacy_websites/) | [GitHub](https://github.com/ayamilcodersdev/pharmacy_websites) |
 | Pharmacy | [New Inshal Medicine](https://ayamilcodersdev.github.io/pharmacy_websites/new_inshal_medicine/) | [Browse gallery](https://ayamilcodersdev.github.io/pharmacy_websites/) | [GitHub](https://github.com/ayamilcodersdev/pharmacy_websites) |
+| Pharmacy | [Pak Pharmacy](https://ayamilcodersdev.github.io/pharmacy_websites/pak_pharmacy/) | [Browse gallery](https://ayamilcodersdev.github.io/pharmacy_websites/) | [GitHub](https://github.com/ayamilcodersdev/pharmacy_websites) |
 | Real Estate | [Zargham Real Estate](https://ayamilcodersdev.github.io/real_estate_websites/zargham_real_estate/) | [Browse gallery](https://ayamilcodersdev.github.io/real_estate_websites/) | [GitHub](https://github.com/ayamilcodersdev/real_estate_websites) |
 | Real Estate | [Shama Real Estate](https://ayamilcodersdev.github.io/real_estate_websites/shama_real_estate/) | [Browse gallery](https://ayamilcodersdev.github.io/real_estate_websites/) | [GitHub](https://github.com/ayamilcodersdev/real_estate_websites) |
+| Real Estate | [A One Estate](https://ayamilcodersdev.github.io/real_estate_websites/a_one_estate/) | [Browse gallery](https://ayamilcodersdev.github.io/real_estate_websites/) | [GitHub](https://github.com/ayamilcodersdev/real_estate_websites) |
 
 <!-- live-demos:end -->
 
