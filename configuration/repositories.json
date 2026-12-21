@@ -5,7 +5,7 @@
     {
       "repository": "school_websites",
       "category": "Schools",
-      "count": 3,
+      "count": 4,
       "gallery": "https://ayamilcodersdev.github.io/school_websites/",
       "projects": [
         {
@@ -22,13 +22,18 @@
           "name": "GPS Old Sadiqabad",
           "folder": "gps_old_sadiqabad",
           "preview": "https://ayamilcodersdev.github.io/school_websites/gps_old_sadiqabad/"
+        },
+        {
+          "name": "Paramount Grammar High School",
+          "folder": "paramount_grammar_high_school",
+          "preview": "https://ayamilcodersdev.github.io/school_websites/paramount_grammar_high_school/"
         }
       ]
     },
     {
       "repository": "sports_websites",
       "category": "Sports & Fitness",
-      "count": 3,
+      "count": 4,
       "gallery": "https://ayamilcodersdev.github.io/sports_websites/",
       "projects": [
         {
@@ -45,13 +50,18 @@
           "name": "Body Studio",
           "folder": "body_studio",
           "preview": "https://ayamilcodersdev.github.io/sports_websites/body_studio/"
+        },
+        {
+          "name": "Al Noor Gym",
+          "folder": "al_noor_gym",
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/al_noor_gym/"
         }
       ]
     },
     {
       "repository": "pharmacy_websites",
       "category": "Pharmacy",
-      "count": 3,
+      "count": 4,
       "gallery": "https://ayamilcodersdev.github.io/pharmacy_websites/",
       "projects": [
         {
@@ -68,13 +78,18 @@
           "name": "Pak Pharmacy",
           "folder": "pak_pharmacy",
           "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/pak_pharmacy/"
+        },
+        {
+          "name": "Huzaifa Pharmacy Plus",
+          "folder": "huzaifa_pharmacy_plus",
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/huzaifa_pharmacy_plus/"
         }
       ]
     },
     {
       "repository": "real_estate_websites",
       "category": "Real Estate",
-      "count": 3,
+      "count": 4,
       "gallery": "https://ayamilcodersdev.github.io/real_estate_websites/",
       "projects": [
         {
@@ -91,6 +106,11 @@
           "name": "A One Estate",
           "folder": "a_one_estate",
           "preview": "https://ayamilcodersdev.github.io/real_estate_websites/a_one_estate/"
+        },
+        {
+          "name": "J Properties & Builders",
+          "folder": "j_properties_builders",
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/j_properties_builders/"
         }
       ]
     }
