@@ -5,7 +5,7 @@
     {
       "repository": "school_websites",
       "category": "Schools",
-      "count": 5,
+      "count": 6,
       "gallery": "https://ayamilcodersdev.github.io/school_websites/",
       "projects": [
         {
@@ -32,13 +32,18 @@
           "name": "GPS Public Colony",
           "folder": "gps_public_colony",
           "preview": "https://ayamilcodersdev.github.io/school_websites/gps_public_colony/"
+        },
+        {
+          "name": "GPS MC Town Sadiqabad",
+          "folder": "gps_mc_town_sadiqabad",
+          "preview": "https://ayamilcodersdev.github.io/school_websites/gps_mc_town_sadiqabad/"
         }
       ]
     },
     {
       "repository": "sports_websites",
       "category": "Sports & Fitness",
-      "count": 5,
+      "count": 6,
       "gallery": "https://ayamilcodersdev.github.io/sports_websites/",
       "projects": [
         {
@@ -65,13 +70,18 @@
           "name": "Body Holics Fitness Club",
           "folder": "body_holics_fitness_club",
           "preview": "https://ayamilcodersdev.github.io/sports_websites/body_holics_fitness_club/"
+        },
+        {
+          "name": "Power Gym & Fitness Center",
+          "folder": "power_gym_fitness_center",
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/power_gym_fitness_center/"
         }
       ]
     },
     {
       "repository": "pharmacy_websites",
       "category": "Pharmacy",
-      "count": 5,
+      "count": 6,
       "gallery": "https://ayamilcodersdev.github.io/pharmacy_websites/",
       "projects": [
         {
@@ -98,13 +108,18 @@
           "name": "M/S Allah Tawakal Medicine Company",
           "folder": "allah_tawakal_medicine_company",
           "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/allah_tawakal_medicine_company/"
+        },
+        {
+          "name": "M/S A.R Pharmacy",
+          "folder": "ar_pharmacy",
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/ar_pharmacy/"
         }
       ]
     },
     {
       "repository": "real_estate_websites",
       "category": "Real Estate",
-      "count": 5,
+      "count": 6,
       "gallery": "https://ayamilcodersdev.github.io/real_estate_websites/",
       "projects": [
         {
@@ -131,6 +146,11 @@
           "name": "Global Estate Agency",
           "folder": "global_estate_agency",
           "preview": "https://ayamilcodersdev.github.io/real_estate_websites/global_estate_agency/"
+        },
+        {
+          "name": "Ahmed Property Dealer",
+          "folder": "ahmed_property_dealer",
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/ahmed_property_dealer/"
         }
       ]
     }
