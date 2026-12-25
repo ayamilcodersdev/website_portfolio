@@ -5,7 +5,7 @@
     {
       "repository": "school_websites",
       "category": "Schools",
-      "count": 7,
+      "count": 8,
       "gallery": "https://ayamilcodersdev.github.io/school_websites/",
       "projects": [
         {
@@ -42,13 +42,18 @@
           "name": "GGPS Sadiq Abad Deh",
           "folder": "ggps_sadiq_abad_deh",
           "preview": "https://ayamilcodersdev.github.io/school_websites/ggps_sadiq_abad_deh/"
+        },
+        {
+          "name": "GPS Ghafoor A Sadiqabad No.2",
+          "folder": "gps_ghafoor_a_sadiqabad_no2",
+          "preview": "https://ayamilcodersdev.github.io/school_websites/gps_ghafoor_a_sadiqabad_no2/"
         }
       ]
     },
     {
       "repository": "sports_websites",
       "category": "Sports & Fitness",
-      "count": 7,
+      "count": 8,
       "gallery": "https://ayamilcodersdev.github.io/sports_websites/",
       "projects": [
         {
@@ -85,13 +90,18 @@
           "name": "Crossfit Gym & Slimming Centre",
           "folder": "crossfit_gym",
           "preview": "https://ayamilcodersdev.github.io/sports_websites/crossfit_gym/"
+        },
+        {
+          "name": "Jinnah Sports Complex",
+          "folder": "jinnah_sports_complex",
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/jinnah_sports_complex/"
         }
       ]
     },
     {
       "repository": "pharmacy_websites",
       "category": "Pharmacy",
-      "count": 7,
+      "count": 8,
       "gallery": "https://ayamilcodersdev.github.io/pharmacy_websites/",
       "projects": [
         {
@@ -128,13 +138,18 @@
           "name": "M/S Nisar Medical Store",
           "folder": "nisar_medical_store",
           "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/nisar_medical_store/"
+        },
+        {
+          "name": "M/S Umer Deen Pharmacy",
+          "folder": "umer_deen_pharmacy",
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/umer_deen_pharmacy/"
         }
       ]
     },
     {
       "repository": "real_estate_websites",
       "category": "Real Estate",
-      "count": 7,
+      "count": 8,
       "gallery": "https://ayamilcodersdev.github.io/real_estate_websites/",
       "projects": [
         {
@@ -171,6 +186,11 @@
           "name": "City Property Advisor",
           "folder": "city_property_advisor",
           "preview": "https://ayamilcodersdev.github.io/real_estate_websites/city_property_advisor/"
+        },
+        {
+          "name": "Rana Javed Property Dealer",
+          "folder": "rana_javed_property_dealer",
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/rana_javed_property_dealer/"
         }
       ]
     }
