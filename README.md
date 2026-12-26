@@ -25,6 +25,7 @@ Browse all published websites in the dashboard, or open any individual preview b
 | Schools | [GPS MC Town Sadiqabad](https://ayamilcodersdev.github.io/school_websites/gps_mc_town_sadiqabad/) | [Browse gallery](https://ayamilcodersdev.github.io/school_websites/) | [GitHub](https://github.com/ayamilcodersdev/school_websites) |
 | Schools | [GGPS Sadiq Abad Deh](https://ayamilcodersdev.github.io/school_websites/ggps_sadiq_abad_deh/) | [Browse gallery](https://ayamilcodersdev.github.io/school_websites/) | [GitHub](https://github.com/ayamilcodersdev/school_websites) |
 | Schools | [GPS Ghafoor A Sadiqabad No.2](https://ayamilcodersdev.github.io/school_websites/gps_ghafoor_a_sadiqabad_no2/) | [Browse gallery](https://ayamilcodersdev.github.io/school_websites/) | [GitHub](https://github.com/ayamilcodersdev/school_websites) |
+| Schools | [GGPS 136/P Faiz Colony](https://ayamilcodersdev.github.io/school_websites/ggps_136_p_faiz_colony/) | [Browse gallery](https://ayamilcodersdev.github.io/school_websites/) | [GitHub](https://github.com/ayamilcodersdev/school_websites) |
 | Sports & Fitness | [Rehmani Power Gym](https://ayamilcodersdev.github.io/sports_websites/rehmani_power_gym/) | [Browse gallery](https://ayamilcodersdev.github.io/sports_websites/) | [GitHub](https://github.com/ayamilcodersdev/sports_websites) |
 | Sports & Fitness | [Leo Fitness Club](https://ayamilcodersdev.github.io/sports_websites/leo_fitness_club/) | [Browse gallery](https://ayamilcodersdev.github.io/sports_websites/) | [GitHub](https://github.com/ayamilcodersdev/sports_websites) |
 | Sports & Fitness | [Body Studio](https://ayamilcodersdev.github.io/sports_websites/body_studio/) | [Browse gallery](https://ayamilcodersdev.github.io/sports_websites/) | [GitHub](https://github.com/ayamilcodersdev/sports_websites) |
@@ -33,6 +34,7 @@ Browse all published websites in the dashboard, or open any individual preview b
 | Sports & Fitness | [Power Gym & Fitness Center](https://ayamilcodersdev.github.io/sports_websites/power_gym_fitness_center/) | [Browse gallery](https://ayamilcodersdev.github.io/sports_websites/) | [GitHub](https://github.com/ayamilcodersdev/sports_websites) |
 | Sports & Fitness | [Crossfit Gym & Slimming Centre](https://ayamilcodersdev.github.io/sports_websites/crossfit_gym/) | [Browse gallery](https://ayamilcodersdev.github.io/sports_websites/) | [GitHub](https://github.com/ayamilcodersdev/sports_websites) |
 | Sports & Fitness | [Jinnah Sports Complex](https://ayamilcodersdev.github.io/sports_websites/jinnah_sports_complex/) | [Browse gallery](https://ayamilcodersdev.github.io/sports_websites/) | [GitHub](https://github.com/ayamilcodersdev/sports_websites) |
+| Sports & Fitness | [Afzaal Cricket Club](https://ayamilcodersdev.github.io/sports_websites/afzaal_cricket_club/) | [Browse gallery](https://ayamilcodersdev.github.io/sports_websites/) | [GitHub](https://github.com/ayamilcodersdev/sports_websites) |
 | Pharmacy | [Al-Sharif Pharmacy](https://ayamilcodersdev.github.io/pharmacy_websites/al_sharif_pharmacy/) | [Browse gallery](https://ayamilcodersdev.github.io/pharmacy_websites/) | [GitHub](https://github.com/ayamilcodersdev/pharmacy_websites) |
 | Pharmacy | [New Inshal Medicine](https://ayamilcodersdev.github.io/pharmacy_websites/new_inshal_medicine/) | [Browse gallery](https://ayamilcodersdev.github.io/pharmacy_websites/) | [GitHub](https://github.com/ayamilcodersdev/pharmacy_websites) |
 | Pharmacy | [Pak Pharmacy](https://ayamilcodersdev.github.io/pharmacy_websites/pak_pharmacy/) | [Browse gallery](https://ayamilcodersdev.github.io/pharmacy_websites/) | [GitHub](https://github.com/ayamilcodersdev/pharmacy_websites) |
@@ -41,6 +43,7 @@ Browse all published websites in the dashboard, or open any individual preview b
 | Pharmacy | [M/S A.R Pharmacy](https://ayamilcodersdev.github.io/pharmacy_websites/ar_pharmacy/) | [Browse gallery](https://ayamilcodersdev.github.io/pharmacy_websites/) | [GitHub](https://github.com/ayamilcodersdev/pharmacy_websites) |
 | Pharmacy | [M/S Nisar Medical Store](https://ayamilcodersdev.github.io/pharmacy_websites/nisar_medical_store/) | [Browse gallery](https://ayamilcodersdev.github.io/pharmacy_websites/) | [GitHub](https://github.com/ayamilcodersdev/pharmacy_websites) |
 | Pharmacy | [M/S Umer Deen Pharmacy](https://ayamilcodersdev.github.io/pharmacy_websites/umer_deen_pharmacy/) | [Browse gallery](https://ayamilcodersdev.github.io/pharmacy_websites/) | [GitHub](https://github.com/ayamilcodersdev/pharmacy_websites) |
+| Pharmacy | [M/S Shahid Medical Store](https://ayamilcodersdev.github.io/pharmacy_websites/shahid_medical_store/) | [Browse gallery](https://ayamilcodersdev.github.io/pharmacy_websites/) | [GitHub](https://github.com/ayamilcodersdev/pharmacy_websites) |
 | Real Estate | [Zargham Real Estate](https://ayamilcodersdev.github.io/real_estate_websites/zargham_real_estate/) | [Browse gallery](https://ayamilcodersdev.github.io/real_estate_websites/) | [GitHub](https://github.com/ayamilcodersdev/real_estate_websites) |
 | Real Estate | [Shama Real Estate](https://ayamilcodersdev.github.io/real_estate_websites/shama_real_estate/) | [Browse gallery](https://ayamilcodersdev.github.io/real_estate_websites/) | [GitHub](https://github.com/ayamilcodersdev/real_estate_websites) |
 | Real Estate | [A One Estate](https://ayamilcodersdev.github.io/real_estate_websites/a_one_estate/) | [Browse gallery](https://ayamilcodersdev.github.io/real_estate_websites/) | [GitHub](https://github.com/ayamilcodersdev/real_estate_websites) |
@@ -49,6 +52,7 @@ Browse all published websites in the dashboard, or open any individual preview b
 | Real Estate | [Ahmed Property Dealer](https://ayamilcodersdev.github.io/real_estate_websites/ahmed_property_dealer/) | [Browse gallery](https://ayamilcodersdev.github.io/real_estate_websites/) | [GitHub](https://github.com/ayamilcodersdev/real_estate_websites) |
 | Real Estate | [City Property Advisor](https://ayamilcodersdev.github.io/real_estate_websites/city_property_advisor/) | [Browse gallery](https://ayamilcodersdev.github.io/real_estate_websites/) | [GitHub](https://github.com/ayamilcodersdev/real_estate_websites) |
 | Real Estate | [Rana Javed Property Dealer](https://ayamilcodersdev.github.io/real_estate_websites/rana_javed_property_dealer/) | [Browse gallery](https://ayamilcodersdev.github.io/real_estate_websites/) | [GitHub](https://github.com/ayamilcodersdev/real_estate_websites) |
+| Real Estate | [Zikriya Estate Agency](https://ayamilcodersdev.github.io/real_estate_websites/zikriya_estate_agency/) | [Browse gallery](https://ayamilcodersdev.github.io/real_estate_websites/) | [GitHub](https://github.com/ayamilcodersdev/real_estate_websites) |
 
 <!-- live-demos:end -->
 
@@ -103,3 +107,4 @@ Browse all published websites in the dashboard, or open any individual preview b
 - Technology & Software
 
 Developed by [Ayamil](https://ayamilcoders.com/) [Coders](https://wa.me/923127592672).
+
