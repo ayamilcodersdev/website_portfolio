@@ -5,7 +5,7 @@
     {
       "repository": "school_websites",
       "category": "Schools",
-      "count": 10,
+      "count": 11,
       "gallery": "https://ayamilcodersdev.github.io/school_websites/",
       "projects": [
         {
@@ -57,13 +57,18 @@
           "name": "GGHS Ahmad Pur Lamma",
           "folder": "gghs_ahmad_pur_lamma",
           "preview": "https://ayamilcodersdev.github.io/school_websites/gghs_ahmad_pur_lamma/"
+        },
+        {
+          "name": "GHS Rafiq Ahmad Pur Lama",
+          "folder": "ghs_rafiq_ahmad_pur_lama",
+          "preview": "https://ayamilcodersdev.github.io/school_websites/ghs_rafiq_ahmad_pur_lama/"
         }
       ]
     },
     {
       "repository": "sports_websites",
       "category": "Sports & Fitness",
-      "count": 10,
+      "count": 11,
       "gallery": "https://ayamilcodersdev.github.io/sports_websites/",
       "projects": [
         {
@@ -115,13 +120,18 @@
           "name": "Sharex Cricket Club",
           "folder": "sharex_cricket_club",
           "preview": "https://ayamilcodersdev.github.io/sports_websites/sharex_cricket_club/"
+        },
+        {
+          "name": "Al-Mehmood Cricket Club",
+          "folder": "al_mehmood_cricket_club",
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/al_mehmood_cricket_club/"
         }
       ]
     },
     {
       "repository": "pharmacy_websites",
       "category": "Pharmacy",
-      "count": 10,
+      "count": 11,
       "gallery": "https://ayamilcodersdev.github.io/pharmacy_websites/",
       "projects": [
         {
@@ -173,13 +183,18 @@
           "name": "M/S Hunaiz Pharmacy",
           "folder": "hunaiz_pharmacy",
           "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/hunaiz_pharmacy/"
+        },
+        {
+          "name": "M/S Nomani Medical Store",
+          "folder": "nomani_medical_store",
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/nomani_medical_store/"
         }
       ]
     },
     {
       "repository": "real_estate_websites",
       "category": "Real Estate",
-      "count": 10,
+      "count": 11,
       "gallery": "https://ayamilcodersdev.github.io/real_estate_websites/",
       "projects": [
         {
@@ -231,6 +246,11 @@
           "name": "Mian Akhtar Estate Agency",
           "folder": "mian_akhtar_estate_agency",
           "preview": "https://ayamilcodersdev.github.io/real_estate_websites/mian_akhtar_estate_agency/"
+        },
+        {
+          "name": "Al Noor Real Estate",
+          "folder": "al_noor_real_estate",
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/al_noor_real_estate/"
         }
       ]
     }
