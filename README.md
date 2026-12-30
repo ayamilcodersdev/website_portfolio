@@ -11,6 +11,8 @@ Browse all published websites in the dashboard, or open any individual preview b
 > [!NOTE]
 > This collection showcases independent website concepts by Ayamil Coders, not official sites of the featured organizations. Commissioned client projects are not listed in this collection.
 
+For custom development enquiries, see Ayamil Coders' [web development services](https://ayamilcoders.com/services/web-development).
+
 ## Live website previews
 
 <!-- live-demos:start -->
