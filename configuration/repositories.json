@@ -5,7 +5,7 @@
     {
       "repository": "school_websites",
       "category": "Schools",
-      "count": 12,
+      "count": 13,
       "gallery": "https://ayamilcodersdev.github.io/school_websites/",
       "projects": [
         {
@@ -67,13 +67,18 @@
           "name": "GGHS MC Sadiq Abad",
           "folder": "gghs_mc_sadiq_abad",
           "preview": "https://ayamilcodersdev.github.io/school_websites/gghs_mc_sadiq_abad/"
+        },
+        {
+          "name": "GPS Abid Colony",
+          "folder": "gps_abid_colony",
+          "preview": "https://ayamilcodersdev.github.io/school_websites/gps_abid_colony/"
         }
       ]
     },
     {
       "repository": "sports_websites",
       "category": "Sports & Fitness",
-      "count": 12,
+      "count": 13,
       "gallery": "https://ayamilcodersdev.github.io/sports_websites/",
       "projects": [
         {
@@ -135,13 +140,18 @@
           "name": "Crescent Cricket Club",
           "folder": "crescent_cricket_club",
           "preview": "https://ayamilcodersdev.github.io/sports_websites/crescent_cricket_club/"
+        },
+        {
+          "name": "Farrukh Taekwondo Academy",
+          "folder": "farrukh_taekwondo_academy",
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/farrukh_taekwondo_academy/"
         }
       ]
     },
     {
       "repository": "pharmacy_websites",
       "category": "Pharmacy",
-      "count": 12,
+      "count": 13,
       "gallery": "https://ayamilcodersdev.github.io/pharmacy_websites/",
       "projects": [
         {
@@ -203,13 +213,18 @@
           "name": "M/S Muaz Medical Store",
           "folder": "muaz_medical_store",
           "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/muaz_medical_store/"
+        },
+        {
+          "name": "M/S Al Hadi Medical Store",
+          "folder": "al_hadi_medical_store",
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/al_hadi_medical_store/"
         }
       ]
     },
     {
       "repository": "real_estate_websites",
       "category": "Real Estate",
-      "count": 12,
+      "count": 13,
       "gallery": "https://ayamilcodersdev.github.io/real_estate_websites/",
       "projects": [
         {
@@ -271,6 +286,11 @@
           "name": "Rose Property Dealers",
           "folder": "rose_property_dealers",
           "preview": "https://ayamilcodersdev.github.io/real_estate_websites/rose_property_dealers/"
+        },
+        {
+          "name": "Universal Property Link",
+          "folder": "universal_property_link",
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/universal_property_link/"
         }
       ]
     }
