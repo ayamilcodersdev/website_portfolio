@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1280" role="img" aria-label="Ayamil Coders">
+  <defs>
+    <linearGradient id="blue" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#0069fc"/>
+      <stop offset=".48" stop-color="#074fd0"/>
+      <stop offset="1" stop-color="#0e39a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="1280" rx="319" fill="url(#blue)"/>
+  <g fill="#fff">
+    <path d="M314 896C169 676 297 381 546 301C686 255 840 293 945 408C874 296 749 222 610 222C389 222 208 402 208 624C208 730 249 828 314 896Z"/>
+    <path d="M729 320C511 319 328 488 328 697C328 915 515 1090 757 1073C541 1046 399 877 399 688C399 512 541 355 729 320Z"/>
+    <path d="M460 716C511 982 817 1138 1065 952C861 1059 591 975 460 716Z"/>
+    <path fill-rule="evenodd" d="M568 500H683L747 768H668L659 722H607L598 768H520L568 573H552ZM633 585L615 663H651Z"/>
+    <path fill="none" stroke="#fff" stroke-width="11" d="M903 479L959 504L930 581C894 535 843 557 847 625C848 692 893 713 930 654L957 726C890 789 770 764 770 623C770 523 835 467 902 486Z"/>
+  </g>
+</svg>

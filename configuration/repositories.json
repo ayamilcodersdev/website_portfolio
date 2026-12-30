@@ -11,67 +11,80 @@
         {
           "name": "Ideal Islamic School",
           "folder": "ideal_islamic_school",
-          "preview": "https://ayamilcodersdev.github.io/school_websites/ideal_islamic_school/"
+          "preview": "https://ayamilcodersdev.github.io/school_websites/ideal_islamic_school/",
+          "description": "Explore school life, public events and Hifz studies, then find out how to make an enquiry."
         },
         {
           "name": "Bismillah Higher Secondary School",
           "folder": "bismillah_higher_secondary_school",
-          "preview": "https://ayamilcodersdev.github.io/school_websites/bismillah_higher_secondary_school/"
+          "preview": "https://ayamilcodersdev.github.io/school_websites/bismillah_higher_secondary_school/",
+          "description": "Families can check the school location and prepare for a visit."
         },
         {
           "name": "GPS Old Sadiqabad",
           "folder": "gps_old_sadiqabad",
-          "preview": "https://ayamilcodersdev.github.io/school_websites/gps_old_sadiqabad/"
+          "preview": "https://ayamilcodersdev.github.io/school_websites/gps_old_sadiqabad/",
+          "description": "An introduction for families pairs a guide to the school with its public record in Punjab."
         },
         {
           "name": "Paramount Grammar High School",
           "folder": "paramount_grammar_high_school",
-          "preview": "https://ayamilcodersdev.github.io/school_websites/paramount_grammar_high_school/"
+          "preview": "https://ayamilcodersdev.github.io/school_websites/paramount_grammar_high_school/",
+          "description": "A school field guide with source notes and family visit questions."
         },
         {
           "name": "GPS Public Colony",
           "folder": "gps_public_colony",
-          "preview": "https://ayamilcodersdev.github.io/school_websites/gps_public_colony/"
+          "preview": "https://ayamilcodersdev.github.io/school_websites/gps_public_colony/",
+          "description": "An evidence-led family notebook and primary-school visitor guide."
         },
         {
           "name": "GPS MC Town Sadiqabad",
           "folder": "gps_mc_town_sadiqabad",
-          "preview": "https://ayamilcodersdev.github.io/school_websites/gps_mc_town_sadiqabad/"
+          "preview": "https://ayamilcodersdev.github.io/school_websites/gps_mc_town_sadiqabad/",
+          "description": "A primary-school reading room with family preparation guides and verified public education records."
         },
         {
           "name": "GGPS Sadiq Abad Deh",
           "folder": "ggps_sadiq_abad_deh",
-          "preview": "https://ayamilcodersdev.github.io/school_websites/ggps_sadiq_abad_deh/"
+          "preview": "https://ayamilcodersdev.github.io/school_websites/ggps_sadiq_abad_deh/",
+          "description": "Common Thread: an independent primary-school record and family enquiry guide."
         },
         {
           "name": "GPS Ghafoor A Sadiqabad No.2",
           "folder": "gps_ghafoor_a_sadiqabad_no2",
-          "preview": "https://ayamilcodersdev.github.io/school_websites/gps_ghafoor_a_sadiqabad_no2/"
+          "preview": "https://ayamilcodersdev.github.io/school_websites/gps_ghafoor_a_sadiqabad_no2/",
+          "description": "First Pages: an independent primary-school record and family learning and enquiry guide with original paper-fold illustrations."
         },
         {
           "name": "GGPS 136/P Faiz Colony",
           "folder": "ggps_136_p_faiz_colony",
-          "preview": "https://ayamilcodersdev.github.io/school_websites/ggps_136_p_faiz_colony/"
+          "preview": "https://ayamilcodersdev.github.io/school_websites/ggps_136_p_faiz_colony/",
+          "description": "Margin Notes: an independent primary-school record and family learning notebook with original editorial illustrations."
         },
         {
           "name": "GGHS Ahmad Pur Lamma",
           "folder": "gghs_ahmad_pur_lamma",
-          "preview": "https://ayamilcodersdev.github.io/school_websites/gghs_ahmad_pur_lamma/"
+          "preview": "https://ayamilcodersdev.github.io/school_websites/gghs_ahmad_pur_lamma/",
+          "description": "Next Chapter: an independent high-school record, bilingual family enquiry and study-planning guide."
         },
         {
           "name": "GHS Rafiq Ahmad Pur Lama",
           "folder": "ghs_rafiq_ahmad_pur_lama",
-          "preview": "https://ayamilcodersdev.github.io/school_websites/ghs_rafiq_ahmad_pur_lama/"
+          "preview": "https://ayamilcodersdev.github.io/school_websites/ghs_rafiq_ahmad_pur_lama/",
+          "description": "Study Atlas: an independent high-school record, bilingual term and revision planner and family enquiry guide."
         },
         {
           "name": "GGHS MC Sadiq Abad",
           "folder": "gghs_mc_sadiq_abad",
-          "preview": "https://ayamilcodersdev.github.io/school_websites/gghs_mc_sadiq_abad/"
+          "preview": "https://ayamilcodersdev.github.io/school_websites/gghs_mc_sadiq_abad/",
+          "description": "Study Rhythm: seven editorial school-record and learning guides, with a private bilingual weekly study planner."
         },
         {
           "name": "GPS Abid Colony",
           "folder": "gps_abid_colony",
-          "preview": "https://ayamilcodersdev.github.io/school_websites/gps_abid_colony/"
+          "preview": "https://ayamilcodersdev.github.io/school_websites/gps_abid_colony/",
+          "description": "Number Garden: an independent seven-page arithmetic fieldbook and interactive grouping workbench."
         }
       ]
     },
@@ -84,67 +97,80 @@
         {
           "name": "Rehmani Power Gym",
           "folder": "rehmani_power_gym",
-          "preview": "https://ayamilcodersdev.github.io/sports_websites/rehmani_power_gym/"
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/rehmani_power_gym/",
+          "description": "Find the gym on Zor Kot Road and plan a first visit with a training guide and contact details."
         },
         {
           "name": "Leo Fitness Club",
           "folder": "leo_fitness_club",
-          "preview": "https://ayamilcodersdev.github.io/sports_websites/leo_fitness_club/"
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/leo_fitness_club/",
+          "description": "Explore training options and make a plan for your first session."
         },
         {
           "name": "Body Studio",
           "folder": "body_studio",
-          "preview": "https://ayamilcodersdev.github.io/sports_websites/body_studio/"
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/body_studio/",
+          "description": "A first-visit guide helps people plan a workout in Sadiqabad."
         },
         {
           "name": "Al Noor Gym",
           "folder": "al_noor_gym",
-          "preview": "https://ayamilcodersdev.github.io/sports_websites/al_noor_gym/"
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/al_noor_gym/",
+          "description": "A movement journal for planning a first visit and observing shared training spaces."
         },
         {
           "name": "Body Holics Fitness Club",
           "folder": "body_holics_fitness_club",
-          "preview": "https://ayamilcodersdev.github.io/sports_websites/body_holics_fitness_club/"
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/body_holics_fitness_club/",
+          "description": "A movement manual for preparing a first visit and keeping a training journal."
         },
         {
           "name": "Power Gym & Fitness Center",
           "folder": "power_gym_fitness_center",
-          "preview": "https://ayamilcodersdev.github.io/sports_websites/power_gym_fitness_center/"
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/power_gym_fitness_center/",
+          "description": "An editorial Azizabad field guide with first-visit planning, a private checklist and source notes."
         },
         {
           "name": "Crossfit Gym & Slimming Centre",
           "folder": "crossfit_gym",
-          "preview": "https://ayamilcodersdev.github.io/sports_websites/crossfit_gym/"
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/crossfit_gym/",
+          "description": "Span: an editorial Haq Town visitor guide with location, directory notes and a private planning notebook."
         },
         {
           "name": "Jinnah Sports Complex",
           "folder": "jinnah_sports_complex",
-          "preview": "https://ayamilcodersdev.github.io/sports_websites/jinnah_sports_complex/"
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/jinnah_sports_complex/",
+          "description": "Touchline: an independent civic sporting field guide, with verified venue context and visit planning."
         },
         {
           "name": "Afzaal Cricket Club",
           "folder": "afzaal_cricket_club",
-          "preview": "https://ayamilcodersdev.github.io/sports_websites/afzaal_cricket_club/"
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/afzaal_cricket_club/",
+          "description": "Crease Notes: an independent documentary cricket archive, sporting enquiry guide and private Matchbook."
         },
         {
           "name": "Sharex Cricket Club",
           "folder": "sharex_cricket_club",
-          "preview": "https://ayamilcodersdev.github.io/sports_websites/sharex_cricket_club/"
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/sharex_cricket_club/",
+          "description": "Crease Ledger: an independent documentary cricket reading room, spectator glossary, fictional scorecard and private notebook."
         },
         {
           "name": "Al-Mehmood Cricket Club",
           "folder": "al_mehmood_cricket_club",
-          "preview": "https://ayamilcodersdev.github.io/sports_websites/al_mehmood_cricket_club/"
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/al_mehmood_cricket_club/",
+          "description": "Field Lines: an independent seven-page cricket record, field-position explorer and private spectator notebook."
         },
         {
           "name": "Crescent Cricket Club",
           "folder": "crescent_cricket_club",
-          "preview": "https://ayamilcodersdev.github.io/sports_websites/crescent_cricket_club/"
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/crescent_cricket_club/",
+          "description": "Over by Over: an independent cricket archive reading room and interactive fictional innings timeline."
         },
         {
           "name": "Farrukh Taekwondo Academy",
           "folder": "farrukh_taekwondo_academy",
-          "preview": "https://ayamilcodersdev.github.io/sports_websites/farrukh_taekwondo_academy/"
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/farrukh_taekwondo_academy/",
+          "description": "Form / Field: an independent sporting-space visit guide and private readiness checklist."
         }
       ]
     },
@@ -157,67 +183,80 @@
         {
           "name": "Al-Sharif Pharmacy",
           "folder": "al_sharif_pharmacy",
-          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/al_sharif_pharmacy/"
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/al_sharif_pharmacy/",
+          "description": "Check the pharmacy location against the listing in Punjab’s public directory."
         },
         {
           "name": "New Inshal Medicine",
           "folder": "new_inshal_medicine",
-          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/new_inshal_medicine/"
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/new_inshal_medicine/",
+          "description": "Plan a visit using the address listed in Punjab’s public directory."
         },
         {
           "name": "Pak Pharmacy",
           "folder": "pak_pharmacy",
-          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/pak_pharmacy/"
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/pak_pharmacy/",
+          "description": "Find the outlet and check its public listing before visiting."
         },
         {
           "name": "Huzaifa Pharmacy Plus",
           "folder": "huzaifa_pharmacy_plus",
-          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/huzaifa_pharmacy_plus/"
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/huzaifa_pharmacy_plus/",
+          "description": "An address and landmark guide grounded in Punjab’s public outlet directory."
         },
         {
           "name": "M/S Allah Tawakal Medicine Company",
           "folder": "allah_tawakal_medicine_company",
-          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/allah_tawakal_medicine_company/"
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/allah_tawakal_medicine_company/",
+          "description": "A source-led address index for Cinema Road and Civil Hospital landmarks."
         },
         {
           "name": "M/S A.R Pharmacy",
           "folder": "ar_pharmacy",
-          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/ar_pharmacy/"
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/ar_pharmacy/",
+          "description": "A source-led Roadmark address guide and accessibility concept for Kacha Shahi Road."
         },
         {
           "name": "M/S Nisar Medical Store",
           "folder": "nisar_medical_store",
-          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/nisar_medical_store/"
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/nisar_medical_store/",
+          "description": "Offset Journal: a public-record address and landmark reading concept."
         },
         {
           "name": "M/S Umer Deen Pharmacy",
           "folder": "umer_deen_pharmacy",
-          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/umer_deen_pharmacy/"
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/umer_deen_pharmacy/",
+          "description": "Landmark Index: a public-record address and visitor orientation guide for Manthar Road."
         },
         {
           "name": "M/S Shahid Medical Store",
           "folder": "shahid_medical_store",
-          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/shahid_medical_store/"
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/shahid_medical_store/",
+          "description": "Waymark Journal: a seven-page independent public-record reading of Basti Mian Sab, Manthar Road and the listed landmark."
         },
         {
           "name": "M/S Hunaiz Pharmacy",
           "folder": "hunaiz_pharmacy",
-          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/hunaiz_pharmacy/"
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/hunaiz_pharmacy/",
+          "description": "Street Index: a seven-page independent public-record reading of Shoaib Town, Jamal Din Wali Road and its listed landmark."
         },
         {
           "name": "M/S Nomani Medical Store",
           "folder": "nomani_medical_store",
-          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/nomani_medical_store/"
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/nomani_medical_store/",
+          "description": "Road Ledger: a seven-page independent public-record reading of Shahbazpur Road, Adda Kaman Bhutta and its listed Jamia Masjid landmark."
         },
         {
           "name": "M/S Muaz Medical Store",
           "folder": "muaz_medical_store",
-          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/muaz_medical_store/"
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/muaz_medical_store/",
+          "description": "Turnpoint: an independent public-record guide to Kot Sabzal and a printable address reference card."
         },
         {
           "name": "M/S Al Hadi Medical Store",
           "folder": "al_hadi_medical_store",
-          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/al_hadi_medical_store/"
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/al_hadi_medical_store/",
+          "description": "Millmark: an independent public-record reading of KLP Road and its listed landmark."
         }
       ]
     },
@@ -230,67 +269,80 @@
         {
           "name": "Zargham Real Estate",
           "folder": "zargham_real_estate",
-          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/zargham_real_estate/"
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/zargham_real_estate/",
+          "description": "Compare residential and commercial spaces and use a checklist to prepare for a property viewing."
         },
         {
           "name": "Shama Real Estate",
           "folder": "shama_real_estate",
-          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/shama_real_estate/"
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/shama_real_estate/",
+          "description": "Explore properties, plan a viewing and see what to verify during the visit."
         },
         {
           "name": "A One Estate",
           "folder": "a_one_estate",
-          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/a_one_estate/"
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/a_one_estate/",
+          "description": "Practical viewing guides cover both homes and commercial properties."
         },
         {
           "name": "J Properties & Builders",
           "folder": "j_properties_builders",
-          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/j_properties_builders/"
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/j_properties_builders/",
+          "description": "An architecture fieldbook for comparing spaces and making useful viewing notes."
         },
         {
           "name": "Global Estate Agency",
           "folder": "global_estate_agency",
-          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/global_estate_agency/"
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/global_estate_agency/",
+          "description": "An architectural viewing workbook for evaluating space and planning questions."
         },
         {
           "name": "Ahmed Property Dealer",
           "folder": "ahmed_property_dealer",
-          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/ahmed_property_dealer/"
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/ahmed_property_dealer/",
+          "description": "The Threshold Study: an architectural workbook for residential, commercial, rental and viewing comparisons."
         },
         {
           "name": "City Property Advisor",
           "folder": "city_property_advisor",
-          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/city_property_advisor/"
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/city_property_advisor/",
+          "description": "The City Ledger: an editorial property viewing and question-planning workbook."
         },
         {
           "name": "Rana Javed Property Dealer",
           "folder": "rana_javed_property_dealer",
-          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/rana_javed_property_dealer/"
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/rana_javed_property_dealer/",
+          "description": "Plot Notes: a practical residential and commercial land, evidence and visit preparation guide."
         },
         {
           "name": "Zikriya Estate Agency",
           "folder": "zikriya_estate_agency",
-          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/zikriya_estate_agency/"
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/zikriya_estate_agency/",
+          "description": "Before the Viewing: an independent property observation, visit planning and private preparation notebook."
         },
         {
           "name": "Mian Akhtar Estate Agency",
           "folder": "mian_akhtar_estate_agency",
-          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/mian_akhtar_estate_agency/"
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/mian_akhtar_estate_agency/",
+          "description": "Viewing Grid: seven architectural editorial pages and a private two-option viewing worksheet."
         },
         {
           "name": "Al Noor Real Estate",
           "folder": "al_noor_real_estate",
-          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/al_noor_real_estate/"
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/al_noor_real_estate/",
+          "description": "Compare Before You Commit: seven editorial property-viewing guides and a private printable two-option comparison worksheet."
         },
         {
           "name": "Rose Property Dealers",
           "folder": "rose_property_dealers",
-          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/rose_property_dealers/"
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/rose_property_dealers/",
+          "description": "Visit Sequence: seven architectural fieldbook chapters and a private printable reorderable viewing agenda."
         },
         {
           "name": "Universal Property Link",
           "folder": "universal_property_link",
-          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/universal_property_link/"
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/universal_property_link/",
+          "description": "The Viewing Compass: seven property-viewing chapters and a private ranked-priority worksheet."
         }
       ]
     }

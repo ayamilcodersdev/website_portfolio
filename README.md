@@ -2,7 +2,7 @@
 
 **[▶ Open the live website portfolio](https://ayamilcodersdev.github.io/website_portfolio/)**
 
-Browse all published websites in the dashboard, or open any individual preview below.
+Browse all published website concepts in the portfolio or open an individual live demo below.
 
 ![Static HTML](https://img.shields.io/badge/stack-HTML%2C%20CSS%2C%20JS-0552df?style=flat-square) ![Pilot](https://img.shields.io/badge/stage-Sadiqabad%20pilot-0f3cb0?style=flat-square)
 
@@ -76,18 +76,18 @@ For custom development enquiries, see Ayamil Coders' [web development services](
 
 ## Browse the portfolio
 
-1. Open the dashboard and search by category or project.
-2. Open a gallery to browse the projects it contains, or use **View website** to jump straight into a demo.
-3. Use the project navigation to explore its distinct pages.
-4. For project evidence and limitations, consult its README.
+Use the category buttons to narrow the selection, or press `/` to search by project, industry or feature. Switch between the visual grid and compact list. Select a cover for details, or use **Live ↗** to open the demo directly. Use the left and right arrow keys in the viewer. Escape or browser Back returns to the gallery. Visiting **Saved** preserves the active portfolio search when you return with **Portfolio**.
 
-## Structure and hosting
+Bookmarks and the view preference stay in the browser on this device. If storage is unavailable, bookmarks last until the page reloads. Copying a project link shares that project only.
 
-- `index.html`: portfolio dashboard and planned category list.
-- `assets/`: gallery CSS and search behavior.
-- `configuration/repositories.json`: category and project index.
-- `.nojekyll`: serves the static source directly.
-- GitHub Pages source: `main`, root directory.
+## Run and maintain the portfolio
+
+Open `index.html` directly, or run `python3 -m http.server 3000` in the extracted folder. The static site works on GitHub Pages under a repository subpath. No package installation or build step is required to view or host it.
+
+- Edit project metadata in [configuration/repositories.json](configuration/repositories.json). Add a WebP image to `assets/covers/` named after the project folder. Keep each folder name unique.
+- Run `node scripts/build.mjs` to refresh the marked project and planned-category blocks in `index.html`. Run `node scripts/sync-readme.mjs` to refresh the demo table.
+- Both commands accept `--check` to verify the committed output.
+- See [Design and testing](DESIGN.md) and [Artwork credits](ARTWORK.md). Font licenses are included in `assets/fonts/`.
 
 ## Publishing checklist
 
