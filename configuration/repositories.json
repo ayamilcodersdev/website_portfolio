@@ -5,7 +5,7 @@
     {
       "repository": "school_websites",
       "category": "Schools",
-      "count": 13,
+      "count": 14,
       "gallery": "https://ayamilcodersdev.github.io/school_websites/",
       "projects": [
         {
@@ -85,13 +85,19 @@
           "folder": "gps_abid_colony",
           "preview": "https://ayamilcodersdev.github.io/school_websites/gps_abid_colony/",
           "description": "Number Garden: an independent seven-page arithmetic fieldbook and interactive grouping workbench."
+        },
+        {
+          "name": "GHS Chak No 119-P",
+          "folder": "ghs_chak_no_119_p",
+          "preview": "https://ayamilcodersdev.github.io/school_websites/ghs_chak_no_119_p/",
+          "description": "Field Notes: an independent high-school record and science evidence-literacy learning guide with an interactive data desk."
         }
       ]
     },
     {
       "repository": "sports_websites",
       "category": "Sports & Fitness",
-      "count": 13,
+      "count": 14,
       "gallery": "https://ayamilcodersdev.github.io/sports_websites/",
       "projects": [
         {
@@ -171,13 +177,19 @@
           "folder": "farrukh_taekwondo_academy",
           "preview": "https://ayamilcodersdev.github.io/sports_websites/farrukh_taekwondo_academy/",
           "description": "Form / Field: an independent sporting-space visit guide and private readiness checklist."
+        },
+        {
+          "name": "ZHB Fitness Gym",
+          "folder": "zhb_fitness_gym",
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/zhb_fitness_gym/",
+          "description": "Rhythm: seven editorial chapters on directory orientation, first visits, movement vocabulary, questions and a private browser-only checklist."
         }
       ]
     },
     {
       "repository": "pharmacy_websites",
       "category": "Pharmacy",
-      "count": 13,
+      "count": 14,
       "gallery": "https://ayamilcodersdev.github.io/pharmacy_websites/",
       "projects": [
         {
@@ -257,13 +269,19 @@
           "folder": "al_hadi_medical_store",
           "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/al_hadi_medical_store/",
           "description": "Millmark: an independent public-record reading of KLP Road and its listed landmark."
+        },
+        {
+          "name": "M/S Rashid Shakeel Medical Store",
+          "folder": "rashid_shakeel_medical_store",
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/rashid_shakeel_medical_store/",
+          "description": "Signpost 214: seven directory-literacy chapters and a private printable verification notebook."
         }
       ]
     },
     {
       "repository": "real_estate_websites",
       "category": "Real Estate",
-      "count": 13,
+      "count": 14,
       "gallery": "https://ayamilcodersdev.github.io/real_estate_websites/",
       "projects": [
         {
@@ -343,6 +361,12 @@
           "folder": "universal_property_link",
           "preview": "https://ayamilcodersdev.github.io/real_estate_websites/universal_property_link/",
           "description": "The Viewing Compass: seven property-viewing chapters and a private ranked-priority worksheet."
+        },
+        {
+          "name": "Al Raheem Property Advisor",
+          "folder": "al_raheem_property_advisor",
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/al_raheem_property_advisor/",
+          "description": "The Parcel Atlas: seven architectural observation chapters and a private evidence board."
         }
       ]
     }

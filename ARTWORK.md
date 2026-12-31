@@ -61,3 +61,15 @@ The [AC mark](assets/mark.svg) is a vector rendition of the Ayamil Coders refere
 | Al Noor Real Estate | [Unsplash](https://images.unsplash.com/photo-1613490493576-7fde63acd811) |
 | Rose Property Dealers | [Unsplash](https://images.unsplash.com/photo-1600607687939-ce8a6c25118c) |
 | Universal Property Link | [Unsplash](https://images.unsplash.com/photo-1600596542815-ffad4c1539a9) |
+
+
+## Original concept screenshots — 31 December 2026
+
+These covers show the independent design prototypes themselves, not the real premises, staff or official websites.
+
+| Project | Cover source |
+|---|---|
+| GHS Chak No 119-P | [Original concept screenshot](https://ayamilcodersdev.github.io/school_websites/ghs_chak_no_119_p/) |
+| ZHB Fitness Gym | [Original concept screenshot](https://ayamilcodersdev.github.io/sports_websites/zhb_fitness_gym/) |
+| M/S Rashid Shakeel Medical Store | [Original concept screenshot](https://ayamilcodersdev.github.io/pharmacy_websites/rashid_shakeel_medical_store/) |
+| Al Raheem Property Advisor | [Original concept screenshot](https://ayamilcodersdev.github.io/real_estate_websites/al_raheem_property_advisor/) |
