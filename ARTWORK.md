@@ -73,3 +73,15 @@ These covers show the independent design prototypes themselves, not the real pre
 | ZHB Fitness Gym | [Original concept screenshot](https://ayamilcodersdev.github.io/sports_websites/zhb_fitness_gym/) |
 | M/S Rashid Shakeel Medical Store | [Original concept screenshot](https://ayamilcodersdev.github.io/pharmacy_websites/rashid_shakeel_medical_store/) |
 | Al Raheem Property Advisor | [Original concept screenshot](https://ayamilcodersdev.github.io/real_estate_websites/al_raheem_property_advisor/) |
+
+
+## Original concept covers — 1 January 2027
+
+These covers depict independent design prototypes or original project illustrations, not the real premises, staff or official websites.
+
+| Project | Cover source |
+|---|---|
+| GPS Chak No 210 P | [Original concept screenshot](https://ayamilcodersdev.github.io/school_websites/gps_chak_no_210_p/) |
+| Body Fitness Gym | [Original concept screenshot](https://ayamilcodersdev.github.io/sports_websites/body_fitness_gym/) |
+| M/S Al- Rasheed Pharma Solutions | [Original concept screenshot](https://ayamilcodersdev.github.io/pharmacy_websites/al_rasheed_pharma_solutions/) |
+| Friends Property Advisor | [Original concept screenshot](https://ayamilcodersdev.github.io/real_estate_websites/friends_property_advisor/) |

@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "city": "Sadiqabad",
+  "city": "Sadiqabad and Rahim Yar Khan",
   "categories": [
     {
       "repository": "school_websites",
       "category": "Schools",
-      "count": 14,
+      "count": 15,
       "gallery": "https://ayamilcodersdev.github.io/school_websites/",
       "projects": [
         {
@@ -91,13 +91,19 @@
           "folder": "ghs_chak_no_119_p",
           "preview": "https://ayamilcodersdev.github.io/school_websites/ghs_chak_no_119_p/",
           "description": "Field Notes: an independent high-school record and science evidence-literacy learning guide with an interactive data desk."
+        },
+        {
+          "name": "GPS Chak No 210 P",
+          "folder": "gps_chak_no_210_p",
+          "preview": "https://ayamilcodersdev.github.io/school_websites/gps_chak_no_210_p/",
+          "description": "Paper Trail: an independent seven-page primary-school record and early-reading fieldbook with a private, interactive story-ordering desk."
         }
       ]
     },
     {
       "repository": "sports_websites",
       "category": "Sports & Fitness",
-      "count": 14,
+      "count": 15,
       "gallery": "https://ayamilcodersdev.github.io/sports_websites/",
       "projects": [
         {
@@ -183,13 +189,19 @@
           "folder": "zhb_fitness_gym",
           "preview": "https://ayamilcodersdev.github.io/sports_websites/zhb_fitness_gym/",
           "description": "Rhythm: seven editorial chapters on directory orientation, first visits, movement vocabulary, questions and a private browser-only checklist."
+        },
+        {
+          "name": "Body Fitness Gym",
+          "folder": "body_fitness_gym",
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/body_fitness_gym/",
+          "description": "Cadence / 07: an independent seven-chapter directory orientation, first-visit decision aid, evidence notes and private readiness checklist."
         }
       ]
     },
     {
       "repository": "pharmacy_websites",
       "category": "Pharmacy",
-      "count": 14,
+      "count": 15,
       "gallery": "https://ayamilcodersdev.github.io/pharmacy_websites/",
       "projects": [
         {
@@ -275,13 +287,19 @@
           "folder": "rashid_shakeel_medical_store",
           "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/rashid_shakeel_medical_store/",
           "description": "Signpost 214: seven directory-literacy chapters and a private printable verification notebook."
+        },
+        {
+          "name": "M/S Al- Rasheed Pharma Solutions",
+          "folder": "al_rasheed_pharma_solutions",
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/al_rasheed_pharma_solutions/",
+          "description": "MARKET / 09–10: a seven-page public-directory address study and private printable folio for Al Madina General Market and KLP Road."
         }
       ]
     },
     {
       "repository": "real_estate_websites",
       "category": "Real Estate",
-      "count": 14,
+      "count": 15,
       "gallery": "https://ayamilcodersdev.github.io/real_estate_websites/",
       "projects": [
         {
@@ -367,6 +385,12 @@
           "folder": "al_raheem_property_advisor",
           "preview": "https://ayamilcodersdev.github.io/real_estate_websites/al_raheem_property_advisor/",
           "description": "The Parcel Atlas: seven architectural observation chapters and a private evidence board."
+        },
+        {
+          "name": "Friends Property Advisor",
+          "folder": "friends_property_advisor",
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/friends_property_advisor/",
+          "description": "Second Look: seven architectural observation chapters and a private, printable viewing-debrief question sheet."
         }
       ]
     }
