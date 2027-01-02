@@ -85,3 +85,15 @@ These covers depict independent design prototypes or original project illustrati
 | Body Fitness Gym | [Original concept screenshot](https://ayamilcodersdev.github.io/sports_websites/body_fitness_gym/) |
 | M/S Al- Rasheed Pharma Solutions | [Original concept screenshot](https://ayamilcodersdev.github.io/pharmacy_websites/al_rasheed_pharma_solutions/) |
 | Friends Property Advisor | [Original concept screenshot](https://ayamilcodersdev.github.io/real_estate_websites/friends_property_advisor/) |
+
+
+## Original concept covers — 2 January 2027
+
+These covers depict independent design prototypes or original project illustrations, not actual premises, staff or official websites.
+
+| Project | Cover source |
+|---|---|
+| GPS Chak 149/P | [Original concept artwork or screenshot](https://ayamilcodersdev.github.io/school_websites/gps_chak_149_p/) |
+| Ideal Gym | [Original concept artwork or screenshot](https://ayamilcodersdev.github.io/sports_websites/ideal_gym/) |
+| M/S Al-Bari Medical Store | [Original concept artwork or screenshot](https://ayamilcodersdev.github.io/pharmacy_websites/al_bari_medical_store/) |
+| Arham Property Advisor | [Original concept artwork or screenshot](https://ayamilcodersdev.github.io/real_estate_websites/arham_property_advisor/) |

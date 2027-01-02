@@ -5,7 +5,7 @@
     {
       "repository": "school_websites",
       "category": "Schools",
-      "count": 15,
+      "count": 16,
       "gallery": "https://ayamilcodersdev.github.io/school_websites/",
       "projects": [
         {
@@ -97,13 +97,19 @@
           "folder": "gps_chak_no_210_p",
           "preview": "https://ayamilcodersdev.github.io/school_websites/gps_chak_no_210_p/",
           "description": "Paper Trail: an independent seven-page primary-school record and early-reading fieldbook with a private, interactive story-ordering desk."
+        },
+        {
+          "name": "GPS Chak 149/P",
+          "folder": "gps_chak_149_p",
+          "preview": "https://ayamilcodersdev.github.io/school_websites/gps_chak_149_p/",
+          "description": "Shape Almanac: an independent seven-page primary-school record and geometry fieldbook with a private, accessible pattern workshop."
         }
       ]
     },
     {
       "repository": "sports_websites",
       "category": "Sports & Fitness",
-      "count": 15,
+      "count": 16,
       "gallery": "https://ayamilcodersdev.github.io/sports_websites/",
       "projects": [
         {
@@ -195,13 +201,19 @@
           "folder": "body_fitness_gym",
           "preview": "https://ayamilcodersdev.github.io/sports_websites/body_fitness_gym/",
           "description": "Cadence / 07: an independent seven-chapter directory orientation, first-visit decision aid, evidence notes and private readiness checklist."
+        },
+        {
+          "name": "Ideal Gym",
+          "folder": "ideal_gym",
+          "preview": "https://ayamilcodersdev.github.io/sports_websites/ideal_gym/",
+          "description": "Common Ground: a seven-chapter independent training-space fieldbook with directory orientation, visit questions, and a private decision worksheet."
         }
       ]
     },
     {
       "repository": "pharmacy_websites",
       "category": "Pharmacy",
-      "count": 15,
+      "count": 16,
       "gallery": "https://ayamilcodersdev.github.io/pharmacy_websites/",
       "projects": [
         {
@@ -293,13 +305,19 @@
           "folder": "al_rasheed_pharma_solutions",
           "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/al_rasheed_pharma_solutions/",
           "description": "MARKET / 09–10: a seven-page public-directory address study and private printable folio for Al Madina General Market and KLP Road."
+        },
+        {
+          "name": "M/S Al-Bari Medical Store",
+          "folder": "al_bari_medical_store",
+          "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/al_bari_medical_store/",
+          "description": "ACROSS: an independent seven-page public-record address study of Lateefabad and Jamal Din Wali Road, with a printable verification folio."
         }
       ]
     },
     {
       "repository": "real_estate_websites",
       "category": "Real Estate",
-      "count": 15,
+      "count": 16,
       "gallery": "https://ayamilcodersdev.github.io/real_estate_websites/",
       "projects": [
         {
@@ -391,6 +409,12 @@
           "folder": "friends_property_advisor",
           "preview": "https://ayamilcodersdev.github.io/real_estate_websites/friends_property_advisor/",
           "description": "Second Look: seven architectural observation chapters and a private, printable viewing-debrief question sheet."
+        },
+        {
+          "name": "Arham Property Advisor",
+          "folder": "arham_property_advisor",
+          "preview": "https://ayamilcodersdev.github.io/real_estate_websites/arham_property_advisor/",
+          "description": "The Everyday Address: seven architectural field-guide chapters and a private local viewing diary for everyday routines."
         }
       ]
     }
